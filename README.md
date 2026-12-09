@@ -128,7 +128,7 @@ Restored frames are written under `demo/test_result/` by default. Change `--save
 
 ## ✨ Acknowledgement
 
-This code is based on [BasicVSR++](https://github.com/ckkelvinchan/BasicVSR_PlusPlus) and [MMagic](https://github.com/open-mmlab/mmagic). Thanks for their awesome work!
+This code is based on [BasicVSR++](https://github.com/ckkelvinchan/BasicVSR_PlusPlus) and [MMagic](https://github.com/open-mmlab/mmagic). Thanks for their awesome work! [Deblurring Is Solved](https://arxiv.org/abs/2612.10878) provides a [plain-PyTorch inference port](https://huggingface.co/Illaitar/dbis/tree/main/dbis-SelfHVD-HVD) of our HVD-trained SelfHVD checkpoint and reports [cross-dataset results on GoPro, REDS, BSD, and DVD](https://deblurring.io/methods/selfhvd.html).Thanks to the authors for making the port and benchmark available!
 
 ---
 
